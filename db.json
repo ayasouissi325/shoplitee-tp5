@@ -1,9 +1,25 @@
 {
   "categories": [
-    { "id": 1, "nom": "Maroquinerie", "slug": "maroquinerie" },
-    { "id": 2, "nom": "Céramique", "slug": "ceramique" },
-    { "id": 3, "nom": "Textile", "slug": "textile" },
-    { "id": 4, "nom": "Cosmétiques", "slug": "cosmetiques" }
+    {
+      "id": 1,
+      "nom": "Maroquinerie",
+      "slug": "maroquinerie"
+    },
+    {
+      "id": 2,
+      "nom": "Céramique",
+      "slug": "ceramique"
+    },
+    {
+      "id": 3,
+      "nom": "Textile",
+      "slug": "textile"
+    },
+    {
+      "id": 4,
+      "nom": "Cosmétiques",
+      "slug": "cosmetiques"
+    }
   ],
   "products": [
     {
@@ -12,7 +28,7 @@
       "categoryId": 1,
       "description": "Sac besace en cuir de chèvre tanné végétal à Fès. Doublure en coton épais, bandoulière réglable et fermoir en laiton brossé.",
       "prix": 89000,
-      "stock": 6,
+      "stock": 4,
       "note": 4.7,
       "nbAvis": 23,
       "images": [
@@ -28,7 +44,7 @@
       "categoryId": 2,
       "description": "Tajine en terre cuite peint à la main par les artisans potiers de Safi. Idéal pour la décoration intérieure ou la présentation de table.",
       "prix": 34900,
-      "stock": 12,
+      "stock": 9,
       "note": 4.6,
       "nbAvis": 38,
       "images": [
@@ -58,7 +74,7 @@
       "categoryId": 1,
       "description": "Babouches artisanales cousues main en cuir souple couleur camel, semelle antidérapante résistante pour intérieur et extérieur.",
       "prix": 18500,
-      "stock": 18,
+      "stock": 16,
       "note": 4.5,
       "nbAvis": 44,
       "images": [
@@ -73,7 +89,7 @@
       "categoryId": 1,
       "description": "Pouf rond en cuir véritable brodé à la main avec motifs géométriques traditionnels. Livré non rembourré avec fermeture éclair discrète.",
       "prix": 49000,
-      "stock": 4,
+      "stock": 2,
       "note": 4.8,
       "nbAvis": 19,
       "images": [
@@ -131,7 +147,7 @@
       "categoryId": 1,
       "description": "Sac à dos robuste en cuir huilé patiné, compartiment pour ordinateur 15 pouces et sangles rembourrées.",
       "prix": 115000,
-      "stock": 3,
+      "stock": 0,
       "note": 4.9,
       "nbAvis": 12,
       "images": [
@@ -654,17 +670,42 @@
     }
   ],
   "promos": [
-    { "id": 1, "code": "ETUDIANT10", "pourcentage": 10, "actif": true },
-    { "id": 2, "code": "BIENVENUE15", "pourcentage": 15, "actif": true },
-    { "id": 3, "code": "SOLDES30", "pourcentage": 30, "actif": false }
+    {
+      "id": 1,
+      "code": "ETUDIANT10",
+      "pourcentage": 10,
+      "actif": true
+    },
+    {
+      "id": 2,
+      "code": "BIENVENUE15",
+      "pourcentage": 15,
+      "actif": true
+    },
+    {
+      "id": 3,
+      "code": "SOLDES30",
+      "pourcentage": 30,
+      "actif": false
+    }
   ],
   "orders": [
     {
       "id": 1001,
       "userId": 2,
       "items": [
-        { "productId": 2, "titre": "Tajine décoratif", "prix": 34900, "quantite": 1 },
-        { "productId": 34, "titre": "Huile d'argan bio 100 ml", "prix": 14500, "quantite": 2 }
+        {
+          "productId": 2,
+          "titre": "Tajine décoratif",
+          "prix": 34900,
+          "quantite": 1
+        },
+        {
+          "productId": 34,
+          "titre": "Huile d'argan bio 100 ml",
+          "prix": 14500,
+          "quantite": 2
+        }
       ],
       "adresse": {
         "nom": "Salma Benali",
@@ -686,8 +727,18 @@
       "id": 1002,
       "userId": 2,
       "items": [
-        { "productId": 4, "titre": "Babouches berbères camel", "prix": 18500, "quantite": 1 },
-        { "productId": 14, "titre": "Bol en céramique bleu Fès", "prix": 9500, "quantite": 2 }
+        {
+          "productId": 4,
+          "titre": "Babouches berbères camel",
+          "prix": 18500,
+          "quantite": 1
+        },
+        {
+          "productId": 14,
+          "titre": "Bol en céramique bleu Fès",
+          "prix": 9500,
+          "quantite": 2
+        }
       ],
       "adresse": {
         "nom": "Salma Benali",
@@ -704,6 +755,57 @@
       "total": 37250,
       "statut": "en_attente",
       "creeLe": "2026-12-20T14:15:00.000Z"
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "productId": 9,
+          "titre": "Sac à dos cuir vintage",
+          "prix": 115000,
+          "quantite": 3
+        },
+        {
+          "productId": 1,
+          "titre": "Sac en cuir tanné",
+          "prix": 89000,
+          "quantite": 2
+        },
+        {
+          "productId": 4,
+          "titre": "Babouches berbères camel",
+          "prix": 18500,
+          "quantite": 2
+        },
+        {
+          "productId": 5,
+          "titre": "Pouf marocain brodé",
+          "prix": 49000,
+          "quantite": 2
+        },
+        {
+          "productId": 2,
+          "titre": "Tajine décoratif",
+          "prix": 34900,
+          "quantite": 3
+        }
+      ],
+      "adresse": {
+        "nom": "Salma",
+        "adresse": "HAY BRANES LAKDIMA  TANGER",
+        "ville": "Tanger",
+        "codePostal": "90000",
+        "telephone": "0604061208"
+      },
+      "modePaiement": "carte",
+      "sousTotal": 762700,
+      "livraison": 0,
+      "remise": 114405,
+      "codePromo": "BIENVENUE15",
+      "total": 648295,
+      "statut": "en_attente",
+      "creeLe": "2026-12-29T15:16:25.448Z",
+      "id": 1003
     }
   ]
 }
