@@ -1,0 +1,79 @@
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  position: relative;
+}
+
+.step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  position: relative;
+  text-align: center;
+}
+
+.step::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: calc(50% + 22px);
+  width: calc(100% - 44px);
+  height: 2px;
+  background-color: var(--color-border);
+}
+
+.step:last-child::after {
+  display: none;
+}
+
+.done::after {
+  background-color: var(--color-primary);
+}
+
+.circle {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  border: 2px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-text-secondary);
+  z-index: 1;
+}
+
+.active .circle,
+.done .circle {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.label {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.active .label {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.done .label {
+  color: var(--color-text);
+}
+
+@media (min-width: 640px) {
+  .label {
+    font-size: var(--font-size-sm);
+  }
+}
